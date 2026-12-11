@@ -1,16 +1,42 @@
-# OOP Java Practicals
+# Object-Oriented Programming Practicals
 
-Hello! This is my Java programming repository for my Object-Oriented Programming (OOP) course.
+This repository contains my Java practical exercises for the Object-Oriented Programming course.
 
-I will be using this repository to upload my class practicals, exercises and assignments throughout the semester.
+## Project Structure
 
-## What I'm Using
+oop-java-practicals/
+- Main.java
+- README.md
+- banking/
+  - BankAccount.java
+  - Main.java
+
+## Banking Application
+
+The Banking Application demonstrates fundamental Object-Oriented Programming concepts through a simple bank account management system.
+
+### Features
+
+- Account creation using default and parameterised constructors.
+- Encapsulation through private attributes.
+- Getters and setters.
+- Deposit functionality.
+- Withdrawal functionality.
+- Account details display.
+- Input validation and transaction handling.
+
+### Concepts Demonstrated
+
+- Classes and Objects
+- Constructors
+- Encapsulation
+- Getters and Setters
+- Methods
+- Conditional Statements
+- Data Validation
+
+## Technologies Used
+
 - Java
-- VS Code
-- GitHub
-
-## My First Program
-My first program is a simple Java program that displays a welcome message.
-
-## Purpose
-To practise Java programming and improve my coding skills as I learn more about Object-Oriented Programming.
+- Visual Studio Code
+- Git and GitHub
